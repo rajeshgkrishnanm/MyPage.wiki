@@ -1,0 +1,1 @@
+This page contains all essential information about Python in single page.
