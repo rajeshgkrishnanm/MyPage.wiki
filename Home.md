@@ -1,4 +1,4 @@
-Welcome to me first ever WIKI page                                                    Rajesh Gopalakrishnan
+Welcome to first ever WIKI page of Rajesh Gopalakrishnan
 
 ![](https://github.com/rajeshgkrishnanm/MyPage/blob/master/Python_to_SQL_Flow.JPG)
 
